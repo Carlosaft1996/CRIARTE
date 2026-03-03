@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.venv
+.env
+.venv
+
+# Jupyter Notebooks
+*.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# Model/weights
+*.pth
+*.pt
+
+# Tolopose models
+tolopose_s*
+tolopose_x*
+
+# Output folders
+output_very_strict/
+
+# Data
+/data/
+!/data/sample_video/
+!/data/sample_video_complete/
+!/data/data_procesed/
+
+# Others
+aux1.txt
